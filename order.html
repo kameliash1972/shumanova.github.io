@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles/styles.css">
+    <script src="../javascript/index.js" type="module"></script>
+    <script src="../javascript/image-data.js" type="module"></script>
+    <title>Ресторант: Поръчки</title>
+</head>
+
+<body>
+    <main>
+        <header id="menu">
+            <nav id="navigation">
+                <ul>
+                    <li class="nav-list-item">
+                        <a href="./index.html" class="nav-link">Начало</a>
+                    </li>
+                    <li class="nav-list-item">
+                        <a href="./menu.html" class="nav-link">Меню</a>
+                    </li>
+                    <li class="nav-list-item">
+                        <a href="./order.html" class="nav-link">Поръчки</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <section id="orders">
+            <div class="form-wrapper">
+                <h2 class="subtitle">Потвърдете Вашата поръчка</h2>
+                <form action="submit-reservation.php" method="post">
+                    <label>
+                        Име:
+                        <input type="text" name="name" placeholder="Собствено и фамилно име" required>
+                    </label>
+                    <label>
+                        Email:
+                        <input type="email" name="email" placeholder="Email" required>
+
+                    </label>
+                    <label>Адрес:
+                        <input type="text" name="reservation-date" placeholder="Вашия адрес" required>
+                    </label>
+                    <div id="items-wrapper">
+                        <h2 class="subtitle">Поръчани продукти от Вас</h2>
+                        <div id="order-items">
+
+                        </div>
+                        <h3 class="subtitle" id="price">Цена: </h3>
+                    </div>
+                    <button id="submit-button" class="main-button">Поръчай</button>
+                </form>
+            </div>
+        </section>
+        <section id="success">
+            <div id="success-card">
+                <h1 class="title">Поръчката успешна!</h1>
+                <a href="./index.html" class="main-button">Начало</a>
+            </div>
+        </section>
+
+        <footer>
+            <section id="contact">
+                <h2>За контакти:</h2>
+                <p>Улица Иван Вазов 3, Пазарджик, България</p>
+                <p>Email: contact@restaurantfantasy.com | Телефон: +359123456789</p>
+                </section>
+            <section class="social-media">
+                <h2>Последвайте ни</h2>
+                <p>Останете свързани с нас в социалните медии restaurantfantasy!</p>
+            </section>
+        </footer>
+    </main>
+</body>
+
+</html>

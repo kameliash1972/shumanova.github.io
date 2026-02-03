@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles/styles.css">
+    <script src="../javascript/index.js" type="module" defer></script>
+    <script src="../javascript/image-data.js" type="module" defer></script>
+    <title>Ресторант: Начало</title>
+</head>
+
+<body>
+    <header id="menu">
+        <nav id="navigation">
+            <ul>
+                <li class="nav-list-item">
+                    <a href="./index.html" class="nav-link">Начало</a>
+                </li>
+                <li class="nav-list-item">
+                    <a href="./menu.html" class="nav-link">Меню</a>
+                </li>
+                <li class="nav-list-item">
+                    <a href="./order.html" class="nav-link">Поръчки</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <div class="hero-container">
+            <h1 class="title">Добре дошли в restaurantfantasy.com</h1>
+            <p class="subtitle">Качествена храна и незабравими преживявания.</p>
+        </div>
+    </section>
+
+    <section id="menu-list">
+        <h2 class="title">Нашето меню</h2>
+        <p class="subtitle">Разгледайте нашата селекция от предястия, основни ястия и десерти. Независимо дали сте в настроение
+             за обилно ястие или леко похапване, в нашето меню има за всекиго по нещо.</p>
+        <div id="menu-preview">
+            <div data-id="1" class="menu-item">
+                <img class="menu-item-img" src="../assets/images/menu-items/menu-item1.jpg" alt="Шоколадова наслада">
+                <div class="card-content">
+                    <div class="info-wrapper">
+                        <h3 class="menu-heading">Шоколадова наслада</h3>
+                        <p class="item-description">Слоеве от наситен шоколад и кремообразен пълнеж, елегантно поднесени в 
+                            кристална чиния, идеални за задоволяване на апетита ви за сладко.</p>
+                    </div>
+                    <h3 class="subtitle price">Цена: 8.99</h3>
+                    <button class="main-button" click="addToOrder">Добави към поръчката</button>
+
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img class="menu-item-img" src="../assets/images/menu-items/menu-item2.jpg"
+                    alt="Шоколадов креп с ягоди">
+                <div class="card-content">
+                    <div class="info-wrapper">
+                        <h3 class="menu-heading">Шоколадов креп с ягоди</h3>
+                        <p class="item-description">Деликатен шоколадов креп, обгръщащ пресни резени ягоди и банани,
+                             украсен с бита сметана, боровинки и топка шоколадов сладолед.</p>
+                    </div>
+                    <h3 class="subtitle">Цена: 9.99</h3>
+                    <button class="main-button" click="addToOrder">Добави към поръчката</button>
+
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img class="menu-item-img" src="../assets/images/menu-items/menu-item10.jpg" alt="Шоколадов залез">
+                <div class="card-content">
+                    <div class="info-wrapper">
+                        <h3 class="menu-heading">Шоколадов залез</h3>
+                        <p class="item-description">На вашето внимание е разкошна и сиропирана шоколадова торта с лава,
+                             залята с лъскав шоколадов сос. Богатството му е прекрасно балансирано от топка ванилов
+                              сладолед, увенчан с череша, която добавя цвят и пикантен вкус. Тъмният фон подчертава
+                               ястието, за да привлече цялото ви внимание.</p>
+                    </div>
+                    <h3 class="subtitle">Цена: 7.99</h3>
+                    <button class="main-button" click="addToOrder">Добави към поръчката</button>
+
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img class="menu-item-img" src="../assets/images/menu-items/menu-item11.jpg" alt="Ягодова наслада">
+                <div class="card-content">
+                    <div class="info-wrapper">
+                        <h3 class="menu-heading">Ягодова наслада</h3>
+                        <p class="item-description">Перфектният финал на лятното десертно меню представлява многопластова
+                             ягодова наслада. Основата е от маслена кора, покрита с пласт от яркожълт крем или пудинг.
+                              Следващият пласт включва сочни ягоди, нарязани на филийки, които са идеално сгушени, и
+                               всичко е покрито с лека бита сметана. Всяка хапка е симфония от текстури и вкусове,
+                                което я прави любима на публиката във всяко елитно заведение за хранене.</p>
+                    </div>
+                    <h3 class="subtitle">Цена: 4.99</h3>
+                    <button class="main-button" click="addToOrder">Добави към поръчката</button>
+
+                </div>
+            </div>
+            <div class="menu-item">
+                <img class="menu-item-img" src="../assets/images/menu-items/menu-item5.jpg" alt="Бисквита с парченца шоколад">
+                <div class="card-content">
+                    <div class="info-wrapper">
+                        <h3 class="menu-heading">Бисквита с парченца шоколад</h3>
+                        <p>Бисквитите с парченца шоколад са чудесна компания за чаша кафе или чай, както и за почерпка
+                             за всеки един празник. Шоколадовите бисквити могат да бъдат включени и в списъка с коледни сладки.</p>
+                    </div>
+                    <h3 class="subtitle">Цена: 1.99</h3>
+                    <button class="main-button" click="addToOrder">Добави към поръчката</button>
+
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img class="menu-item-img" src="../assets/images/menu-items/menu-item6.jpg" alt="Черешов пай">
+                <div class="card-content">
+                    <div class="info-wrapper">
+                        <h3 class="menu-heading">Черешов пай</h3>
+                        <p>Черешовият пай е приготвен от хрупкаво тесто за пай и с плънка от череши. Обикновено се
+                             сервира с топка ванилов сладолед или бита сметана.</p>
+                    </div>
+                    <h3 class="subtitle">Цена: 5.99</h3>
+                    <button class="main-button" click="addToOrder">Добави към поръчката</button>
+
+                </div>
+            </div>
+
+
+        </div>
+        <a class="main-button" href="menu.html">Вижте пълното меню</a>
+    </section>
+
+    <footer>
+        <section id="contact">
+            <h2>За контакти:</h2>
+            <p>Улица Иван Вазов 3, Пазарджик, България</p>
+            <p>Email: contact@restaurantfantasy.com | Телефон: +359123456789</p>
+        </section>
+        <section class="social-media">
+            <h2>Последвайте ни</h2>
+            <p>Останете свързани с нас в социалните медии restaurantfantasy!</p>
+        </section>
+    </footer>
+</body>
+
+</html>
